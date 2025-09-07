@@ -2,7 +2,7 @@
 set -euo pipefail
 IFS=$'\n\t'
 
-# ------------ CONFIG (change as needed) ------------
+# ------------config------------
 REGION="${REGION:-ap-south-1}"
 KEY_NAME="${KEY_NAME:-three-tier-demo-key}"
 TAG_PREFIX="${TAG_PREFIX:-three-tier-demo}"
