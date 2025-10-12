@@ -18,6 +18,13 @@ Automated deployment of Web → App → Database architecture on AWS.
 - **Easy Cleanup** - Destroy all resources with one command
 - **Cost-Effective** - Uses t2.micro (free tier eligible)
 
+- ## Requirements
+
+- AWS CLI configured
+- `jq` and `curl` installed
+- AWS credentials
+
+
 ## Usage
 
 ### Deploy Infrastructure
@@ -100,11 +107,6 @@ export GIT_FRONTEND="https://github.com/yourusername/frontend.git"
 - Database only accessible from app tier
 - App tier only accessible from web tier
 
-## Requirements
-
-- AWS CLI configured
-- `jq` and `curl` installed
-- AWS credentials
 
 ## Author
 
